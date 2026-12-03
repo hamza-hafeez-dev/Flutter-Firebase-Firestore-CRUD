@@ -234,7 +234,7 @@ class _FormPageState extends State<FormPage> {
                         label: 'Full Name',
                         icon: Icons.person,
                         validator: (v) => (v == null || v.trim().isEmpty)
-                            ? 'Naam likho'
+                            ? 'Enter Your Name'
                             : null,
                       ),
                       _field(
@@ -246,7 +246,7 @@ class _FormPageState extends State<FormPage> {
                           final text = v?.trim() ?? '';
                           final ok = RegExp(r'^[^@\s]+@[^@\s]+\.[^@\s]+$')
                               .hasMatch(text);
-                          return ok ? null : 'Sahi email likho';
+                          return ok ? null : 'Enter right email';
                         },
                       ),
                       _field(
@@ -258,7 +258,7 @@ class _FormPageState extends State<FormPage> {
                           final text = v?.trim() ?? '';
                           final ok = RegExp(r'^[0-9+\- ]{10,15}$')
                               .hasMatch(text);
-                          return ok ? null : 'Sahi phone number likho';
+                          return ok ? null : 'Enter right phone number';
                         },
                       ),
                       _field(
@@ -269,7 +269,7 @@ class _FormPageState extends State<FormPage> {
                         validator: (v) {
                           final n = int.tryParse(v?.trim() ?? '');
                           if (n == null || n < 1 || n > 120) {
-                            return 'Sahi age likho (1 se 120)';
+                            return 'age must between (1 to 120)';
                           }
                           return null;
                         },
@@ -279,7 +279,7 @@ class _FormPageState extends State<FormPage> {
                         label: 'City',
                         icon: Icons.location_city,
                         validator: (v) => (v == null || v.trim().isEmpty)
-                            ? 'City likho'
+                            ? 'Enter City'
                             : null,
                       ),
                       _field(
