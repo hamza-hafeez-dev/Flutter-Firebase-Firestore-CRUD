@@ -288,7 +288,7 @@ class _FormPageState extends State<FormPage> {
                         icon: Icons.school,
                         action: TextInputAction.done,
                         validator: (v) => (v == null || v.trim().isEmpty)
-                            ? 'Course likho'
+                            ? 'Enter Course'
                             : null,
                       ),
                     ],
